@@ -1,5 +1,4 @@
-
-services:
+﻿services:
   postgres:
     image: postgres:16-alpine
     container_name: taskflow-postgres
@@ -61,6 +60,9 @@ services:
     depends_on:
       backend:
         condition: service_healthy
+    environment:
+      DNS_RESOLVER: "127.0.0.11"
+      BACKEND_HOST: "backend"
     ports:
       - "80:80"
     networks:

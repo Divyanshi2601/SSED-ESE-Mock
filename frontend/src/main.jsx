@@ -88,7 +88,7 @@ function App() {
 
   return <main className="app-shell">
     <header><div><div className="brand"><span className="brand-mark small">T</span><strong>TaskFlow</strong></div><p className="muted">Your work, in a clearer flow.</p></div><div className="profile"><span>{user?.name || 'Student'}</span><button className="outline" onClick={logout}>Log out</button></div></header>
-    <section className="welcome"><div><p className="eyebrow">YOUR WORKSPACE</p><h1>Good to see you, {user?.name || 'there'}.</h1><p className="muted">Capture a task and keep moving forward.</p></div><div className="count"><strong>{tasks.length}</strong><span>total tasks</span></div></section>
+    <section className="welcome"><div><p className="release-banner">TASKFLOW 2.0 - NEW RELEASE</p><p className="eyebrow">YOUR WORKSPACE</p><h1>Good to see you, {user?.name || 'there'}.</h1><p className="muted">Capture a task and keep moving forward.</p></div><div className="count"><strong>{tasks.length}</strong><span>total tasks</span></div></section>
     <section className="panel">
       <h2>Add a task</h2>
       <form className="task-form" onSubmit={addTask}>
